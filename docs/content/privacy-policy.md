@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** September 29, 2026
+**Last updated:** November 24, 2026
 
 This privacy policy describes how PipeIt ("the app") handles information. PipeIt is developed and maintained by an independent developer, not a company.
 
@@ -10,16 +10,18 @@ PipeIt does not collect, store, or transmit any personal data to the developer o
 
 ## What PipeIt does on your device
 
-- Videos you choose to download are saved locally to your device's shared storage (Movies/Pipeit) and are never uploaded anywhere by the app.
-- A local record of your downloads (title, file location, download date) is kept on your device only, so the app can show you your download history. This record is not sent anywhere and is deleted if you clear the app's data or uninstall it.
+- Media you choose to download is saved locally to your device's shared storage (Movies/PipeIt for videos and Music/PipeIt for audio-only downloads) and is never uploaded anywhere by the app.
+- When you tap the download pipe in the app, PipeIt reads your device's clipboard on-device solely to check for a valid media link. Clipboard text is never sent to the developer or any third party.
+- A local record of your downloads (title, thumbnail URL, duration, file size, file location, and download date) and your app preferences (download type, quality, and theme) are kept on your device only. This data is not sent anywhere and is deleted if you clear the app's data or uninstall it.
 - Your device's own backup system (such as Android's built-in backup) may include this locally-stored app data as part of its standard backups, the same as it does for other apps on your device. PipeIt does not control or initiate this — it's a general Android feature, not something PipeIt actively sends anywhere.
 
 ## Network connections the app makes
 
-PipeIt connects to the internet for two purposes only:
+PipeIt connects to the internet for three purposes only:
 
-1. **Fetching videos you request.** When you paste or share a link, the app contacts the site the video is hosted on to retrieve it, the same way opening that link in a browser would. This involves a standard HTTP request to that site — which, like any web request, includes your device's IP address and a User-Agent identifying the app. PipeIt does not add any additional tracking identifiers, analytics, or advertising identifiers to these requests.
-2. **Checking for app updates.** PipeIt periodically checks a public GitHub repository ([pipeit-releases](https://github.com/qasimsyed16/pipeit-releases)) for newer versions. If an update is found, it is downloaded in the background and cryptographically verified before you're prompted to install it. This check is a standard network request and does not send any information about you beyond what any such request includes.
+1. **Fetching media you request.** When you paste or share a link, the app contacts the site the video or audio is hosted on to retrieve metadata, thumbnails, and media streams, the same way opening that link in a browser would. This involves standard HTTP requests to that site (which, like any web request, include your device's IP address and standard client headers). PipeIt does not add any tracking identifiers, analytics, or advertising identifiers to these requests.
+2. **Checking for app updates.** PipeIt periodically checks a public GitHub repository ([pipeit-releases](https://github.com/qasimsyed16/pipeit-releases)) for newer versions. If an update is found, it is downloaded in the background and verified against a SHA-256 checksum before you're prompted to install it.
+3. **Updating the extraction engine.** PipeIt periodically checks the official [yt-dlp](https://github.com/yt-dlp/yt-dlp) GitHub releases in the background (at most once per day after a download completes) to keep its on-device extractor compatible with supported sites.
 
 No data collected by PipeIt is sold, rented, or shared with advertisers, because none is collected.
 
@@ -27,15 +29,15 @@ No data collected by PipeIt is sold, rented, or shared with advertisers, because
 
 PipeIt requests the following device permissions, each used only for its stated purpose:
 
-- **Internet access** — to download videos and check for updates.
+- **Internet access** — to download videos or audio and check for app and extractor updates.
 - **Foreground service / data sync** — to keep an active download or update running reliably, shown to you as a visible, ongoing notification while it's in progress.
-- **Post notifications** — to show you download and update progress and completion.
+- **Post notifications** — to show you download and update progress, cancellation controls, and completion alerts.
 - **Install unknown apps** — requested only when installing an app update you've approved; used solely for that purpose.
-- **Storage (legacy)** — on older Android versions (9 and below), used to save downloaded videos to shared storage. Not requested on newer Android versions, which use a more limited, scoped storage method instead.
+- **Storage (legacy)** — on older Android versions (9 and below), used to save downloaded media to shared storage. Not requested on newer Android versions, which use Android's scoped MediaStore storage instead.
 
 ## Third-party content
 
-PipeIt is a tool for downloading videos from links you provide. It does not host, index, or promote any content. Videos are retrieved directly from the source site at your request. You are responsible for ensuring you have the right to download and use any content you access through the app, and for complying with the terms of service of the sites you download from.
+PipeIt is a tool for downloading videos and audio from links you provide. It does not host, index, or promote any content. Media is retrieved directly from the source site at your request. You are responsible for ensuring you have the right to download and use any content you access through the app, and for complying with the terms of service of the sites you download from.
 
 ## Advertising and analytics
 
